@@ -1,265 +1,288 @@
 {
   "avg": {
-    "bytes": 4818.160620245758,
+    "bytes": 3618.9712987012986,
     "sampleInterval": 1
   },
   "dimensions": {
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "sum": {
     "browserMap": [
       {
-        "pageViews": 601,
+        "pageViews": 708,
         "uaBrowserFamily": "Unknown"
       },
       {
-        "pageViews": 528,
+        "pageViews": 431,
         "uaBrowserFamily": "Chrome"
       },
       {
-        "pageViews": 6,
+        "pageViews": 76,
         "uaBrowserFamily": "Safari"
       },
       {
-        "pageViews": 163,
+        "pageViews": 141,
         "uaBrowserFamily": "Firefox"
       },
       {
         "pageViews": 1,
-        "uaBrowserFamily": "BingBot"
+        "uaBrowserFamily": "Opera"
       },
       {
-        "pageViews": 25,
+        "pageViews": 4,
+        "uaBrowserFamily": "GoogleBot"
+      },
+      {
+        "pageViews": 23,
         "uaBrowserFamily": "MobileSafari"
       },
       {
-        "pageViews": 38,
-        "uaBrowserFamily": "ChromeMobile"
+        "pageViews": 4,
+        "uaBrowserFamily": "SamsungInternet"
       },
       {
-        "pageViews": 155,
+        "pageViews": 1,
+        "uaBrowserFamily": "Facebook"
+      },
+      {
+        "pageViews": 84,
         "uaBrowserFamily": "Edge"
+      },
+      {
+        "pageViews": 1,
+        "uaBrowserFamily": "ChromeDerivative"
       }
     ],
-    "bytes": 16468473,
+    "bytes": 27866079,
     "countryMap": [
       {
-        "bytes": 130564,
+        "bytes": 4158,
         "clientCountryName": "AE",
+        "requests": 2
+      },
+      {
+        "bytes": 3282,
+        "clientCountryName": "AR",
         "requests": 1
       },
       {
-        "bytes": 7005,
+        "bytes": 3797,
         "clientCountryName": "BD",
         "requests": 2
       },
       {
-        "bytes": 334663,
+        "bytes": 13465,
         "clientCountryName": "BE",
-        "requests": 80
-      },
-      {
-        "bytes": 64904,
-        "clientCountryName": "BG",
-        "requests": 3
-      },
-      {
-        "bytes": 558174,
-        "clientCountryName": "BR",
-        "requests": 87
-      },
-      {
-        "bytes": 359212,
-        "clientCountryName": "CA",
-        "requests": 84
-      },
-      {
-        "bytes": 4876,
-        "clientCountryName": "CI",
         "requests": 2
       },
       {
-        "bytes": 54208,
-        "clientCountryName": "CN",
+        "bytes": 29281,
+        "clientCountryName": "BG",
+        "requests": 1
+      },
+      {
+        "bytes": 4180,
+        "clientCountryName": "BH",
+        "requests": 2
+      },
+      {
+        "bytes": 1357612,
+        "clientCountryName": "BR",
+        "requests": 224
+      },
+      {
+        "bytes": 13755,
+        "clientCountryName": "CA",
         "requests": 15
       },
       {
-        "bytes": 6830,
-        "clientCountryName": "CO",
-        "requests": 3
+        "bytes": 450,
+        "clientCountryName": "CG",
+        "requests": 1
       },
       {
-        "bytes": 22543,
+        "bytes": 7221,
+        "clientCountryName": "CH",
+        "requests": 4
+      },
+      {
+        "bytes": 456370,
+        "clientCountryName": "CN",
+        "requests": 20
+      },
+      {
+        "bytes": 24496,
         "clientCountryName": "CZ",
-        "requests": 13
+        "requests": 8
       },
       {
-        "bytes": 51245,
+        "bytes": 978462,
         "clientCountryName": "DE",
-        "requests": 29
+        "requests": 117
       },
       {
-        "bytes": 13545,
-        "clientCountryName": "EG",
-        "requests": 3
-      },
-      {
-        "bytes": 4950,
+        "bytes": 4191,
         "clientCountryName": "ES",
         "requests": 2
       },
       {
-        "bytes": 695759,
+        "bytes": 3159,
         "clientCountryName": "FI",
-        "requests": 162
-      },
-      {
-        "bytes": 178790,
-        "clientCountryName": "FR",
-        "requests": 40
-      },
-      {
-        "bytes": 731153,
-        "clientCountryName": "GB",
-        "requests": 186
-      },
-      {
-        "bytes": 16846,
-        "clientCountryName": "HK",
-        "requests": 4
-      },
-      {
-        "bytes": 215658,
-        "clientCountryName": "ID",
-        "requests": 61
-      },
-      {
-        "bytes": 770280,
-        "clientCountryName": "IN",
-        "requests": 174
-      },
-      {
-        "bytes": 10528,
-        "clientCountryName": "IT",
-        "requests": 4
-      },
-      {
-        "bytes": 17292,
-        "clientCountryName": "JP",
-        "requests": 5
-      },
-      {
-        "bytes": 358601,
-        "clientCountryName": "KR",
-        "requests": 82
-      },
-      {
-        "bytes": 15133,
-        "clientCountryName": "LT",
-        "requests": 7
-      },
-      {
-        "bytes": 13674,
-        "clientCountryName": "MX",
-        "requests": 6
-      },
-      {
-        "bytes": 27628,
-        "clientCountryName": "MY",
-        "requests": 7
-      },
-      {
-        "bytes": 833627,
-        "clientCountryName": "NL",
-        "requests": 202
-      },
-      {
-        "bytes": 592390,
-        "clientCountryName": "NZ",
-        "requests": 207
-      },
-      {
-        "bytes": 41279,
-        "clientCountryName": "PE",
-        "requests": 12
-      },
-      {
-        "bytes": 0,
-        "clientCountryName": "PH",
         "requests": 1
       },
       {
-        "bytes": 39957,
-        "clientCountryName": "PK",
-        "requests": 4
+        "bytes": 62952,
+        "clientCountryName": "FR",
+        "requests": 22
       },
       {
-        "bytes": 274169,
+        "bytes": 390339,
+        "clientCountryName": "GB",
+        "requests": 103
+      },
+      {
+        "bytes": 45861,
+        "clientCountryName": "HK",
+        "requests": 18
+      },
+      {
+        "bytes": 451,
+        "clientCountryName": "IE",
+        "requests": 1
+      },
+      {
+        "bytes": 197852,
+        "clientCountryName": "IN",
+        "requests": 26
+      },
+      {
+        "bytes": 6048,
+        "clientCountryName": "IT",
+        "requests": 3
+      },
+      {
+        "bytes": 24211,
+        "clientCountryName": "JP",
+        "requests": 9
+      },
+      {
+        "bytes": 10227,
+        "clientCountryName": "KR",
+        "requests": 2
+      },
+      {
+        "bytes": 19221,
+        "clientCountryName": "LT",
+        "requests": 5
+      },
+      {
+        "bytes": 4043,
+        "clientCountryName": "MD",
+        "requests": 2
+      },
+      {
+        "bytes": 25746,
+        "clientCountryName": "MY",
+        "requests": 9
+      },
+      {
+        "bytes": 5879,
+        "clientCountryName": "NG",
+        "requests": 2
+      },
+      {
+        "bytes": 11627891,
+        "clientCountryName": "NL",
+        "requests": 4940
+      },
+      {
+        "bytes": 1349982,
+        "clientCountryName": "NZ",
+        "requests": 193
+      },
+      {
+        "bytes": 35043,
+        "clientCountryName": "PE",
+        "requests": 10
+      },
+      {
+        "bytes": 256518,
         "clientCountryName": "PL",
         "requests": 17
       },
       {
-        "bytes": 4949,
-        "clientCountryName": "PS",
-        "requests": 2
+        "bytes": 23976,
+        "clientCountryName": "RO",
+        "requests": 9
       },
       {
-        "bytes": 13753,
-        "clientCountryName": "SA",
-        "requests": 7
-      },
-      {
-        "bytes": 3862,
+        "bytes": 58613,
         "clientCountryName": "SE",
-        "requests": 2
+        "requests": 28
       },
       {
-        "bytes": 431076,
+        "bytes": 2369571,
         "clientCountryName": "SG",
-        "requests": 104
+        "requests": 380
       },
       {
-        "bytes": 392985,
-        "clientCountryName": "TW",
-        "requests": 84
-      },
-      {
-        "bytes": 9173092,
-        "clientCountryName": "US",
-        "requests": 1713
-      },
-      {
-        "bytes": 3273,
-        "clientCountryName": "UY",
+        "bytes": 6722,
+        "clientCountryName": "TN",
         "requests": 1
+      },
+      {
+        "bytes": 627,
+        "clientCountryName": "TR",
+        "requests": 1
+      },
+      {
+        "bytes": 10866,
+        "clientCountryName": "TW",
+        "requests": 1
+      },
+      {
+        "bytes": 8414029,
+        "clientCountryName": "US",
+        "requests": 1507
+      },
+      {
+        "bytes": 454,
+        "clientCountryName": "VE",
+        "requests": 1
+      },
+      {
+        "bytes": 9183,
+        "clientCountryName": "VN",
+        "requests": 6
+      },
+      {
+        "bytes": 5895,
+        "clientCountryName": "ZA",
+        "requests": 2
       }
     ],
     "ipClassMap": [
       {
         "ipType": "unknown",
-        "requests": 975
-      },
-      {
-        "ipType": "badHost",
-        "requests": 88
+        "requests": 775
       },
       {
         "ipType": "searchEngine",
-        "requests": 31
+        "requests": 26
       },
       {
         "ipType": "allowlist",
-        "requests": 2
+        "requests": 4
       },
       {
         "ipType": "noRecord",
-        "requests": 2322
+        "requests": 6895
       }
     ],
-    "pageViews": 1517,
-    "requests": 3418
+    "pageViews": 1474,
+    "requests": 7700
   },
   "uniq": {
-    "uniques": 256
+    "uniques": 288
   }
 }
